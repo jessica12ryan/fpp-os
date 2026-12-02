@@ -1,3 +1,9 @@
+## [1.1.5] - 2026-12-02
+
+- Build triggered manually or no new commits since last release
+
+---
+
 ## [1.1.4] - 2026-11-26
 
 - Merge pull request #65 from jessica12ryan/dependabot/npm_and_yarn/flasher/electron-45.4.1 (jessica12ryan)
