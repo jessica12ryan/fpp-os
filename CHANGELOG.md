@@ -1,3 +1,23 @@
+## [1.1.6] - 2026-12-17
+
+- Merge pull request #71 from jessica12ryan/dependabot/npm_and_yarn/flasher/electron-45.7.0 (jessica12ryan)
+- Merge pull request #72 from jessica12ryan/dependabot/npm_and_yarn/flasher/eslint-10.17.0 (jessica12ryan)
+- Bump eslint from 10.16.0 to 10.17.0 in /flasher (dependabot[bot])
+- Bump electron from 45.6.1 to 45.7.0 in /flasher (dependabot[bot])
+- Merge pull request #69 from jessica12ryan/dependabot/npm_and_yarn/flasher/electron-45.6.1 (jessica12ryan)
+- Bump electron from 45.5.0 to 45.6.1 in /flasher (dependabot[bot])
+- Merge pull request #70 from jessica12ryan/dependabot/npm_and_yarn/flasher/globals-17.15.0 (jessica12ryan)
+- Bump globals from 17.14.0 to 17.15.0 in /flasher (dependabot[bot])
+- Fix flasher npm audit vulnerabilities (jessica12ryan)
+- Merge pull request #68 from jessica12ryan/dependabot/npm_and_yarn/flasher/npm_and_yarn-678b280d76 (jessica12ryan)
+- Bump cross-spawn (dependabot[bot])
+- Merge pull request #67 from jessica12ryan/dependabot/npm_and_yarn/flasher/electron-45.5.0 (jessica12ryan)
+- Merge pull request #66 from jessica12ryan/dependabot/npm_and_yarn/flasher/eslint-10.16.0 (jessica12ryan)
+- Bump electron from 45.4.1 to 45.5.0 in /flasher (dependabot[bot])
+- Bump eslint from 10.15.0 to 10.16.0 in /flasher (dependabot[bot])
+
+---
+
 ## [1.1.5] - 2026-12-02
 
 - Build triggered manually or no new commits since last release
