@@ -23,12 +23,28 @@
     "sudo-prompt": "^9.2.1"
   },
   "overrides": {
-    "minimatch": "^11.0.31",
-    "tar": "^8.1.2",
-    "@electron/asar": "^4.3.2",
+    "minimatch": "^11.0.33",
+    "tar": "^8.2.4",
+    "js-yaml": "^4.3.3",
+    "@electron/asar": {
+      ".": "^4.3.2",
+      "glob": "^15.0.21"
+    },
     "@electron/universal": "^3.0.6",
     "dir-compare": {
       "minimatch": "^3.0.5"
+    },
+    "app-builder-lib": {
+      "semver": "^7.8.6",
+      "@electron/get": {
+        "semver": "^6.3.2"
+      },
+      "tiny-async-pool": {
+        "semver": "^5.7.3"
+      }
+    },
+    "global-agent": {
+      "semver": "^7.8.6"
     }
   }
 }
