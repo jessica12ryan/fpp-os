@@ -91,7 +91,8 @@ jobs:
             exit 1
           fi
           npm version "$VERSION" --no-git-tag-version --allow-same-version
-          echo "✓ package.json version set to $(node -p \"require('./package.json').version\")"
+          PKG_VERSION=$(node -p "require('./package.json').version")
+          echo "✓ package.json version set to $PKG_VERSION"
 
       - name: Build flasher
         working-directory: flasher
