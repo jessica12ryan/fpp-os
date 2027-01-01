@@ -1,0 +1,48 @@
+name: Bug Report
+description: Create a bug report to help us improve FPP-OS
+title: "Bug: "
+labels: "bug"
+body:
+  - type: "input"
+    attributes:
+      label: "FPP Version and Hardware"
+      description: "Please enter the FPP-OS version you are using and hardware type"
+      placeholder: "FPP-OS 0.1.0 running on (VM or PC Type)"
+    validations:
+      required: false
+  - type: "dropdown"
+    attributes:
+      label: "Architecture"
+      description: "Please select 32 or 64 bit"
+      options:
+        - "-- Select Architecture --"
+        - "32-Bit"
+        - "64-Bit"
+      default: 0
+    validations:
+      required: false
+  - type: "textarea"
+    attributes:
+      label: "Describe the Bug / Steps to Reproduce"
+      description: "A clear and concise description of what the bug is and the steps to be taken to reproduce.A clear and concise description of what the bug is and the steps to be taken to reproduce"
+      value: "1. Go to '...'\n2. Click on '....'\n3. Scroll down to '....'\n4. See error"
+    validations:
+      required: false
+  - type: "textarea"
+    attributes:
+      label: "Expected Behavior"
+      description: "A clear and concise description of what you expected to happen and why"
+    validations:
+      required: false
+  - type: "textarea"
+    attributes:
+      label: "Additional Context"
+      description: " Add any other context about the problem here"
+    validations:
+      required: false
+  - type: "upload"
+    attributes:
+      label: "Additional Attachments"
+      description: "Please attach any additional files here (e.g. screenshots). If this is an install issue, attach screenshots or photos of the installation error if possible. Please do not upload sensitive information as it will be posted publicly on GitHub."
+    validations:
+      required: false
